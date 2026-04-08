@@ -302,7 +302,8 @@ object DatabaseModule {
             PIMDatabase::class.java,
             "pim_database.db" // 登录后动态切换数据库
         )
-            .fallbackToDestructiveMigration()
+            // 增量 Migration（v1→v9，共 8 个 Migration，禁止 destructive fallback）
+            .addMigrations(*ALL_MIGRATIONS)
             .build()
     }
 
@@ -411,7 +412,8 @@ abstract class PIMDatabase : RoomDatabase() {
                 PIMDatabase::class.java,
                 "pim_${tenantId}_${userId}.db"
             )
-                .fallbackToDestructiveMigration()
+                // 增量 Migration（v1→v9，禁止 destructive fallback）
+                .addMigrations(*ALL_MIGRATIONS)
                 .build()
         }
     }

@@ -134,7 +134,7 @@ const response = await apiClient.upload('/upload/image', formData)
 - 单例模式
 - 自动重连（最多 50 次，指数退避 + 30% 随机抖动）
 - 心跳检测（前台 30s / 后台 120s，页面可见性感知）
-- 事件订阅/发布机制（27 种事件类型）
+- 事件订阅/发布机制（32 种事件类型）
 - seq 连续性校验 + Gap 自动 HTTP 补拉
 - IndexedDB 持久化
 

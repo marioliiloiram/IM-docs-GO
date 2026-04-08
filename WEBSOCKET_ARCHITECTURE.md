@@ -135,7 +135,7 @@ web/src/
 │   ├── security.ts        # 安全信息
 │   └── index.ts           # 统一导出
 └── pages/Messages/hooks/
-    ├── useMessageEvents.ts  # WS 事件处理（27 种事件）
+    ├── useMessageEvents.ts  # WS 事件处理（32 种事件）
     ├── useMessageSend.ts    # 消息发送 + 乐观更新
     └── useMessageScroll.ts  # 滚动行为管理
 ```
